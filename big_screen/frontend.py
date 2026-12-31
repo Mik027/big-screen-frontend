@@ -244,7 +244,13 @@ class BigScreenApp:
         import win32con
         import win32gui
 
-        hwnd = pygame.display.get_wm_info()["window"]
+        try:
+            hwnd = pygame.display.get_wm_info().get("window")
+        except (pygame.error, KeyError, AttributeError):
+            hwnd = None
+        if not hwnd:
+            # Pilote vidéo sans fenêtre native (ex. SDL_VIDEODRIVER=dummy) : rien à styler.
+            return
         style = win32gui.GetWindowLong(hwnd, win32con.GWL_STYLE)
         bits = (
             win32con.WS_CAPTION
