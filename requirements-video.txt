@@ -1,0 +1,2 @@
+# Optionnel : fonds et mode attract en .mp4 (UTILISER_VIDEO = True dans config/variables.ini)
+opencv-python-headless>=4.8

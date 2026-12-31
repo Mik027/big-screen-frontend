@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Build / distribution
+build/
+dist/
+*.spec
+*.spec.bak
+*.log
+
+# ROMs et médias générés localement (ne pas publier de ROMs copyrightées)
+roms/*
+!roms/.gitkeep
+*.zip
+*.7z
+!packaging/*.zip
+
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,5 @@
+# Linux : pygame (+ tkinter fourni avec Python pour la fenêtre Options).
+# Windows : pywin32 + psutil pour le placement des fenêtres MAME.
+pygame>=2.5
+psutil>=5.9; sys_platform == "win32"
+pywin32>=306; sys_platform == "win32"

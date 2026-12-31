@@ -1,0 +1,4726 @@
+{
+ "genere_par": "tools/generate_rom_metadata.py",
+ "mame_version": "0.264",
+ "jeux": {
+  "1941": {
+   "fichier": "1941.zip",
+   "description": "1941: Counter Attack (World 900227)",
+   "annee": "1990",
+   "editeur": "Capcom",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "1942": {
+   "fichier": "1942.zip",
+   "description": "1942 (Revision B)",
+   "annee": "1984",
+   "editeur": "Capcom",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "1943": {
+   "fichier": "1943.zip",
+   "description": "1943: The Battle of Midway (Euro)",
+   "annee": "1987",
+   "editeur": "Capcom",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "1943kai": {
+   "fichier": "1943kai.zip",
+   "description": "1943 Kai: Midway Kaisen (Japan)",
+   "annee": "1987",
+   "editeur": "Capcom",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "1943mii": {
+   "fichier": "1943mii.zip",
+   "description": "1943: The Battle of Midway Mark II (US)",
+   "annee": "1987",
+   "editeur": "Capcom",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "1945kiii": {
+   "fichier": "1945kiii.zip",
+   "description": "1945k III (newer, OPCX2 PCB)",
+   "annee": "2000",
+   "editeur": "Oriental Soft",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "19xx": {
+   "fichier": "19xx.zip",
+   "description": "19XX: The War Against Destiny (Euro 960104)",
+   "annee": "1996",
+   "editeur": "Capcom",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "acrobatm": {
+   "fichier": "acrobatm.zip",
+   "description": "Acrobat Mission",
+   "annee": "1991",
+   "editeur": "UPL (Taito license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "aerofgt": {
+   "fichier": "aerofgt.zip",
+   "description": "Aero Fighters (World / USA + Canada / Korea / Hong Kong / Taiwan) (newer hardware)",
+   "annee": "1992",
+   "editeur": "Video System Co.",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "agallet": {
+   "fichier": "agallet.zip",
+   "description": "Air Gallet (Europe)",
+   "annee": "1996",
+   "editeur": "Gazelle (Banpresto license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "airass": {
+   "fichier": "airass.zip",
+   "description": "Air Assault (World)",
+   "annee": "1993",
+   "editeur": "Irem",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "airattck": {
+   "fichier": "airattck.zip",
+   "description": "Air Attack (set 1)",
+   "annee": "1996",
+   "editeur": "Comad",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "airduel": {
+   "fichier": "airduel.zip",
+   "description": "Air Duel (World, M82 hardware)",
+   "annee": "1990",
+   "editeur": "Irem",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 256,
+   "res_tate": [
+    256,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "alcon": {
+   "fichier": "alcon.zip",
+   "description": "Alcon (US)",
+   "annee": "1986",
+   "editeur": "Toaplan / Taito America Corp.",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 296,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    296
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "amazon": {
+   "fichier": "amazon.zip",
+   "description": "Soldier Girl Amazon",
+   "annee": "1986",
+   "editeur": "Nichibutsu",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "androidp": {
+   "fichier": "androidp.zip",
+   "description": "Android (prototype, later build)",
+   "annee": "1987",
+   "editeur": "Nasco",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 192,
+   "res_tate": [
+    192,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "angelkds": {
+   "fichier": "angelkds.zip",
+   "description": "Angel Kids (Japan)",
+   "annee": "1988",
+   "editeur": "Sega / Nasco?",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "arbalest": {
+   "fichier": "arbalest.zip",
+   "description": "Arbalester",
+   "annee": "1989",
+   "editeur": "Jordan I.S. / Seta",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "arcadian": {
+   "fichier": "arcadian.zip",
+   "description": "Arcadia (NMK)",
+   "annee": "1994",
+   "editeur": "NMK",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "argus": {
+   "fichier": "argus.zip",
+   "description": "Argus",
+   "annee": "1986",
+   "editeur": "NMK (Jaleco license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "arkanoid": {
+   "fichier": "arkanoid.zip",
+   "description": "Arkanoid (World, older)",
+   "annee": "1986",
+   "editeur": "Taito Corporation Japan",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "arkatour": {
+   "fichier": "arkatour.zip",
+   "description": "Tournament Arkanoid (US, older)",
+   "annee": "1987",
+   "editeur": "Taito America Corporation (Romstar license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "arknoid2": {
+   "fichier": "arknoid2.zip",
+   "description": "Arkanoid - Revenge of DOH (World)",
+   "annee": "1987",
+   "editeur": "Taito Corporation Japan",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Casse-briques",
+   "simultane": false
+  },
+  "armedf": {
+   "fichier": "armedf.zip",
+   "description": "Armed F (Japan)",
+   "annee": "1988",
+   "editeur": "Nichibutsu",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "ashura": {
+   "fichier": "ashura.zip",
+   "description": "Ashura Blaster (World)",
+   "annee": "1990",
+   "editeur": "Taito Corporation Japan",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "aso": {
+   "fichier": "aso.zip",
+   "description": "ASO - Armored Scrum Object",
+   "annee": "1985",
+   "editeur": "SNK",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 288,
+   "hauteur": 216,
+   "res_tate": [
+    216,
+    288
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "asuka": {
+   "fichier": "asuka.zip",
+   "description": "Asuka & Asuka (World)",
+   "annee": "1988",
+   "editeur": "Taito Corporation",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "avengers": {
+   "fichier": "avengers.zip",
+   "description": "Avengers (US, revision C)",
+   "annee": "1987",
+   "editeur": "Capcom",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "baryon": {
+   "fichier": "baryon.zip",
+   "description": "Baryon - Future Assault (set 1)",
+   "annee": "1997",
+   "editeur": "SemiCom / Tirano",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 308,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    308
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "batriderhk": {
+   "fichier": "batriderhk.zip",
+   "description": "Armed Police Batrider (Hong Kong) (Mon Dec 22 1997)",
+   "annee": "1998",
+   "editeur": "Raizing / Eighting",
+   "clone_de": "batrider",
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "batsugun": {
+   "fichier": "batsugun.zip",
+   "description": "Batsugun",
+   "annee": "1993",
+   "editeur": "Toaplan",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "battlnts": {
+   "fichier": "battlnts.zip",
+   "description": "Battlantis (program code G)",
+   "annee": "1987",
+   "editeur": "Konami",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "bbakraid": {
+   "fichier": "bbakraid.zip",
+   "description": "Battle Bakraid - Unlimited Version (USA) (Tue Jun 8 1999)",
+   "annee": "1999",
+   "editeur": "Eighting",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "bermudat": {
+   "fichier": "bermudat.zip",
+   "description": "Bermuda Triangle (World?)",
+   "annee": "1987",
+   "editeur": "SNK",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 400,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    400
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "bgaregga": {
+   "fichier": "bgaregga.zip",
+   "description": "Battle Garegga (Europe / USA / Japan / Asia) (Sat Feb 3 1996)",
+   "annee": "1996",
+   "editeur": "Raizing / Eighting",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "bgareggabl": {
+   "fichier": "bgareggabl.zip",
+   "description": "1945 Er Dai / 1945 Part-2 (Chinese hack of Battle Garegga)",
+   "annee": "1998",
+   "editeur": "bootleg (Melody)",
+   "clone_de": "bgaregga",
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "bgareggabla": {
+   "fichier": "bgareggabla.zip",
+   "description": "Leishen Chuan / Thunder Deity Biography (Chinese hack of Battle Garegga)",
+   "annee": "1997",
+   "editeur": "bootleg (Melody)",
+   "clone_de": "bgaregga",
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "blastoff": {
+   "fichier": "blastoff.zip",
+   "description": "Blast Off (Japan)",
+   "annee": "1989",
+   "editeur": "Namco",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 288,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    288
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "blazer": {
+   "fichier": "blazer.zip",
+   "description": "Blazer (Japan)",
+   "annee": "1987",
+   "editeur": "Namco",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 288,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    288
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "block": {
+   "fichier": "block.zip",
+   "description": "Block Block (World 911219 Joystick)",
+   "annee": "1991",
+   "editeur": "Capcom",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "blswhstla": {
+   "fichier": "blswhstla.zip",
+   "description": "Bells & Whistles (Asia, version M)",
+   "annee": "1991",
+   "editeur": "Konami",
+   "clone_de": "blswhstl",
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "bluehawk": {
+   "fichier": "bluehawk.zip",
+   "description": "Blue Hawk",
+   "annee": "1993",
+   "editeur": "Dooyong",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "cairblad": {
+   "fichier": "cairblad.zip",
+   "description": "Change Air Blade (Japan)",
+   "annee": "1999",
+   "editeur": "Sammy",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 338,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    338
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up versus",
+   "simultane": true
+  },
+  "calibr50": {
+   "fichier": "calibr50.zip",
+   "description": "Caliber 50 (Ver. 1.01)",
+   "annee": "1989",
+   "editeur": "Athena / Seta",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Run & gun",
+   "simultane": true
+  },
+  "chopper": {
+   "fichier": "chopper.zip",
+   "description": "Chopper I (US Ver 2)",
+   "annee": "1988",
+   "editeur": "SNK",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 400,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    400
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "commando": {
+   "fichier": "commando.zip",
+   "description": "Commando (World)",
+   "annee": "1985",
+   "editeur": "Capcom",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Run & gun",
+   "simultane": false
+  },
+  "contra": {
+   "fichier": "contra.zip",
+   "description": "Contra (US / Asia, set 1)",
+   "annee": "1987",
+   "editeur": "Konami",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 280,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    280
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Run & gun",
+   "simultane": true
+  },
+  "cyvern": {
+   "fichier": "cyvern.zip",
+   "description": "Cyvern - The Dragon Weapons (US)",
+   "annee": "1998",
+   "editeur": "Kaneko",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "daikaiju": {
+   "fichier": "daikaiju.zip",
+   "description": "Daikaiju no Gyakushu",
+   "annee": "1986",
+   "editeur": "Taito",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "daioh": {
+   "fichier": "daioh.zip",
+   "description": "Daioh",
+   "annee": "1993",
+   "editeur": "Athena",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "dangar": {
+   "fichier": "dangar.zip",
+   "description": "Ufo Robo Dangar (4/09/1987)",
+   "annee": "1986",
+   "editeur": "Nichibutsu",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "dblewing": {
+   "fichier": "dblewing.zip",
+   "description": "Double Wings (set 1)",
+   "annee": "1993",
+   "editeur": "Mitchell",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "ddonpach": {
+   "fichier": "ddonpach.zip",
+   "description": "DoDonPachi (World, 1997 2/ 5 Master Ver.)",
+   "annee": "1997",
+   "editeur": "Cave (Atlus license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "ddp2": {
+   "fichier": "ddp2.zip",
+   "description": "DoDonPachi II - Bee Storm (World, ver. 102)",
+   "annee": "2001",
+   "editeur": "IGS",
+   "clone_de": null,
+   "joueurs": 4,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 448,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    448
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "ddp2101c": {
+   "fichier": "ddp2101c.zip",
+   "description": "DoDonPachi - Feng Bao (China, ver. 101)",
+   "annee": "2001",
+   "editeur": "IGS",
+   "clone_de": "ddp2",
+   "joueurs": 4,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 448,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    448
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "ddp3": {
+   "fichier": "ddp3.zip",
+   "description": "DoDonPachi III (World, 2002.05.15 Master Ver)",
+   "annee": "2002",
+   "editeur": "Cave (AMI license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 448,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    448
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "ddpdfk": {
+   "fichier": "ddpdfk.zip",
+   "description": "DoDonPachi Dai-Fukkatsu Ver 1.5 (2008/06/23 MASTER VER 1.5)",
+   "annee": "2008",
+   "editeur": "Cave (AMI license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "ddpdoj": {
+   "fichier": "ddpdoj.zip",
+   "description": "DoDonPachi Dai-Ou-Jou (Japan, 2002.04.05.Master Ver, 68k Label V101)",
+   "annee": "2002",
+   "editeur": "Cave (AMI license)",
+   "clone_de": "ddp3",
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 448,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    448
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "ddpdojp": {
+   "fichier": "ddpdojp.zip",
+   "description": "DoDonPachi Dai-Ou-Jou (Japan, 2002.04.05 Master Ver, location test)",
+   "annee": "2002",
+   "editeur": "Cave (AMI license)",
+   "clone_de": "ddp3",
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 448,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    448
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "desertbr": {
+   "fichier": "desertbr.zip",
+   "description": "Desert Breaker (World) (FD1094 317-0196)",
+   "annee": "1992",
+   "editeur": "Sega",
+   "clone_de": null,
+   "joueurs": 3,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Run & gun",
+   "simultane": true
+  },
+  "desertwr": {
+   "fichier": "desertwr.zip",
+   "description": "Desert War / Wangan Sensou (ver 1.0)",
+   "annee": "1995",
+   "editeur": "Jaleco",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "devstors": {
+   "fichier": "devstors.zip",
+   "description": "Devastators (ver. Z)",
+   "annee": "1988",
+   "editeur": "Konami",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 304,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    304
+   ],
+   "statut": "preliminary",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "dfkbl": {
+   "fichier": "dfkbl.zip",
+   "description": "DoDonPachi Dai-Fukkatsu Black Label (2010/1/18 BLACK LABEL)",
+   "annee": "2010",
+   "editeur": "Cave",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "dimahoo": {
+   "fichier": "dimahoo.zip",
+   "description": "Dimahoo (Euro 000121)",
+   "annee": "2000",
+   "editeur": "Eighting / Raizing (Capcom license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "dogyuun": {
+   "fichier": "dogyuun.zip",
+   "description": "Dogyuun",
+   "annee": "1992",
+   "editeur": "Toaplan",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "donpachi": {
+   "fichier": "donpachi.zip",
+   "description": "DonPachi (US)",
+   "annee": "1995",
+   "editeur": "Cave (Atlus license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "downtown": {
+   "fichier": "downtown.zip",
+   "description": "DownTown / Mokugeki (set 1)",
+   "annee": "1989",
+   "editeur": "Seta",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Action",
+   "simultane": true
+  },
+  "dragnblz": {
+   "fichier": "dragnblz.zip",
+   "description": "Dragon Blaze",
+   "annee": "2000",
+   "editeur": "Psikyo",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "drtoppel": {
+   "fichier": "drtoppel.zip",
+   "description": "Dr. Toppel's Adventure (World)",
+   "annee": "1987",
+   "editeur": "Kaneko / Taito Corporation Japan",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "dsaber": {
+   "fichier": "dsaber.zip",
+   "description": "Dragon Saber (World, DO2)",
+   "annee": "1990",
+   "editeur": "Namco",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 288,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    288
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "dspirit": {
+   "fichier": "dspirit.zip",
+   "description": "Dragon Spirit (new version (DS3))",
+   "annee": "1987",
+   "editeur": "Namco",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 288,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    288
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "earthjkr": {
+   "fichier": "earthjkr.zip",
+   "description": "U.N. Defense Force: Earth Joker (US / Japan, set 1)",
+   "annee": "1993",
+   "editeur": "Visco",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "eightfrc": {
+   "fichier": "eightfrc.zip",
+   "description": "Eight Forces",
+   "annee": "1994",
+   "editeur": "Tecmo",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "espgal": {
+   "fichier": "espgal.zip",
+   "description": "Espgaluda (2003/10/15 Master Ver)",
+   "annee": "2003",
+   "editeur": "Cave (AMI license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 448,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    448
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "espgal2": {
+   "fichier": "espgal2.zip",
+   "description": "Espgaluda II (2005/11/14.MASTER VER.)",
+   "annee": "2005",
+   "editeur": "Cave (AMI license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "esprade": {
+   "fichier": "esprade.zip",
+   "description": "ESP Ra.De. (World, 1998 4/22 International Ver.)",
+   "annee": "1998",
+   "editeur": "Cave (Atlus license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "evilston": {
+   "fichier": "evilston.zip",
+   "description": "Evil Stone",
+   "annee": "1990",
+   "editeur": "Spacy Industrial, Ltd.",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "explbrkr": {
+   "fichier": "explbrkr.zip",
+   "description": "Explosive Breaker (World)",
+   "annee": "1992",
+   "editeur": "Kaneko",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "extrmatn": {
+   "fichier": "extrmatn.zip",
+   "description": "Extermination (World)",
+   "annee": "1987",
+   "editeur": "Taito Corporation Japan",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "feversos": {
+   "fichier": "feversos.zip",
+   "description": "Fever SOS (World, 98/09/25 VER)",
+   "annee": "1998",
+   "editeur": "Cave (Nihon System license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "fghtatck": {
+   "fichier": "fghtatck.zip",
+   "description": "Fighter & Attacker (US)",
+   "annee": "1992",
+   "editeur": "Namco",
+   "clone_de": null,
+   "joueurs": 4,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 304,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    304
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "fhawk": {
+   "fichier": "fhawk.zip",
+   "description": "Fighting Hawk (World)",
+   "annee": "1988",
+   "editeur": "Taito Corporation Japan",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "fireshrk": {
+   "fichier": "fireshrk.zip",
+   "description": "Fire Shark",
+   "annee": "1990",
+   "editeur": "Toaplan",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "firetrap": {
+   "fichier": "firetrap.zip",
+   "description": "Fire Trap (US, rev A)",
+   "annee": "1986",
+   "editeur": "Woodplace Inc. (Data East USA license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "fixeight": {
+   "fichier": "fixeight.zip",
+   "description": "FixEight (Europe)",
+   "annee": "1992",
+   "editeur": "Toaplan",
+   "clone_de": null,
+   "joueurs": 3,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Run & gun",
+   "simultane": true
+  },
+  "flytiger": {
+   "fichier": "flytiger.zip",
+   "description": "Flying Tiger (set 1)",
+   "annee": "1992",
+   "editeur": "Dooyong",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "frontlin": {
+   "fichier": "frontlin.zip",
+   "description": "Front Line (AA1, 4 PCB version)",
+   "annee": "1982",
+   "editeur": "Taito Corporation",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "fshark": {
+   "fichier": "fshark.zip",
+   "description": "Flying Shark (World)",
+   "annee": "1987",
+   "editeur": "Toaplan / Taito Corporation",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "fstarfrc": {
+   "fichier": "fstarfrc.zip",
+   "description": "Final Star Force (US)",
+   "annee": "1992",
+   "editeur": "Tecmo",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "futari15": {
+   "fichier": "futari15.zip",
+   "description": "Mushihime-Sama Futari Ver 1.5 (2006/12/8.MASTER VER. 1.54.)",
+   "annee": "2006",
+   "editeur": "Cave (AMI license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "futaribl": {
+   "fichier": "futaribl.zip",
+   "description": "Mushihime-Sama Futari Black Label - Another Ver (2009/11/27 INTERNATIONAL BL)",
+   "annee": "2007",
+   "editeur": "Cave (AMI license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "gaiapols": {
+   "fichier": "gaiapols.zip",
+   "description": "Gaiapolis (ver EAF)",
+   "annee": "1993",
+   "editeur": "Konami",
+   "clone_de": null,
+   "joueurs": 4,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 376,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    376
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": "Beat'em up",
+   "simultane": true
+  },
+  "galaga88": {
+   "fichier": "galaga88.zip",
+   "description": "Galaga '88",
+   "annee": "1987",
+   "editeur": "Namco",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 288,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    288
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "galaxygn": {
+   "fichier": "galaxygn.zip",
+   "description": "Galaxy Gunners",
+   "annee": "1989",
+   "editeur": "Electronic Devices Italy",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 352,
+   "hauteur": 256,
+   "res_tate": [
+    256,
+    352
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "galmedes": {
+   "fichier": "galmedes.zip",
+   "description": "Galmedes (Japan)",
+   "annee": "1992",
+   "editeur": "Visco",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "gametngk": {
+   "fichier": "gametngk.zip",
+   "description": "The Game Paradise - Master of Shooting! / Game Tengoku - The Game Paradise (ver 1.0)",
+   "annee": "1995",
+   "editeur": "Jaleco",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "gaplus": {
+   "fichier": "gaplus.zip",
+   "description": "Gaplus (GP2 rev. B)",
+   "annee": "1984",
+   "editeur": "Namco",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 288,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    288
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "gbusters": {
+   "fichier": "gbusters.zip",
+   "description": "Gang Busters (set 1)",
+   "annee": "1988",
+   "editeur": "Konami",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "gekiridn": {
+   "fichier": "gekiridn.zip",
+   "description": "Gekirindan (Ver 2.3O 1995/09/21)",
+   "annee": "1995",
+   "editeur": "Taito Corporation",
+   "clone_de": null,
+   "joueurs": 4,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 232,
+   "res_tate": [
+    232,
+    320
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "gemini": {
+   "fichier": "gemini.zip",
+   "description": "Gemini Wing (World)",
+   "annee": "1987",
+   "editeur": "Tecmo",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "ghox": {
+   "fichier": "ghox.zip",
+   "description": "Ghox (spinner)",
+   "annee": "1991",
+   "editeur": "Toaplan",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "gigas": {
+   "fichier": "gigas.zip",
+   "description": "Gigas (MC-8123, 317-5002)",
+   "annee": "1986",
+   "editeur": "Sega",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "gigasm2": {
+   "fichier": "gigasm2.zip",
+   "description": "Gigas Mark II (MC-8123, 317-5002)",
+   "annee": "1986",
+   "editeur": "Sega",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "gnbarich": {
+   "fichier": "gnbarich.zip",
+   "description": "Gunbarich",
+   "annee": "2001",
+   "editeur": "Psikyo",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "goindol": {
+   "fichier": "goindol.zip",
+   "description": "Goindol (World)",
+   "annee": "1987",
+   "editeur": "SunA",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "preliminary",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "gseeker": {
+   "fichier": "gseeker.zip",
+   "description": "Grid Seeker: Project Storm Hammer (Ver 1.3O)",
+   "annee": "1992",
+   "editeur": "Taito Corporation Japan",
+   "clone_de": null,
+   "joueurs": 4,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "gstream": {
+   "fichier": "gstream.zip",
+   "description": "G-Stream G2020",
+   "annee": "2002",
+   "editeur": "Oriental Soft Japan",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "gulfstrm": {
+   "fichier": "gulfstrm.zip",
+   "description": "Gulf Storm (set 1)",
+   "annee": "1991",
+   "editeur": "Dooyong",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "gulfwar2": {
+   "fichier": "gulfwar2.zip",
+   "description": "Gulf War II (set 1)",
+   "annee": "1991",
+   "editeur": "Comad",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "gunbird": {
+   "fichier": "gunbird.zip",
+   "description": "Gunbird (World)",
+   "annee": "1994",
+   "editeur": "Psikyo",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "gunbird2": {
+   "fichier": "gunbird2.zip",
+   "description": "Gunbird 2 (set 1)",
+   "annee": "1998",
+   "editeur": "Psikyo",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "gundhara": {
+   "fichier": "gundhara.zip",
+   "description": "Gundhara",
+   "annee": "1995",
+   "editeur": "Banpresto",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "gunfront": {
+   "fichier": "gunfront.zip",
+   "description": "Gun & Frontier (World)",
+   "annee": "1990",
+   "editeur": "Taito Corporation Japan",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "gunlock": {
+   "fichier": "gunlock.zip",
+   "description": "Gunlock (Ver 2.3O 1994/01/20)",
+   "annee": "1993",
+   "editeur": "Taito Corporation Japan",
+   "clone_de": null,
+   "joueurs": 4,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "gunsmoke": {
+   "fichier": "gunsmoke.zip",
+   "description": "Gun.Smoke (World, 1985-11-15)",
+   "annee": "1985",
+   "editeur": "Capcom",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "guwange": {
+   "fichier": "guwange.zip",
+   "description": "Guwange (Japan, 1999 6/24 Master Ver 16:55)",
+   "annee": "1999",
+   "editeur": "Cave (Atlus license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "halleysc": {
+   "fichier": "halleysc.zip",
+   "description": "Halley's Comet (US)",
+   "annee": "1986",
+   "editeur": "Taito America Corporation (Coin-It license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    256
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "hamaway": {
+   "fichier": "hamaway.zip",
+   "description": "Hammer Away (Japan, prototype)",
+   "annee": "1991",
+   "editeur": "Sega / Santos",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "hbarrel": {
+   "fichier": "hbarrel.zip",
+   "description": "Heavy Barrel (World)",
+   "annee": "1987",
+   "editeur": "Data East Corporation",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Run & gun",
+   "simultane": true
+  },
+  "horekid": {
+   "fichier": "horekid.zip",
+   "description": "Kid no Hore Hore Daisakusen",
+   "annee": "1987",
+   "editeur": "Nichibutsu",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "hotdogst": {
+   "fichier": "hotdogst.zip",
+   "description": "Hotdog Storm (Korea)",
+   "annee": "1996",
+   "editeur": "Marble (Ace International license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "ibara": {
+   "fichier": "ibara.zip",
+   "description": "Ibara (2005/03/22 MASTER VER.., '06. 3. 7 ver.)",
+   "annee": "2005",
+   "editeur": "Cave (AMI license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "ibarablk": {
+   "fichier": "ibarablk.zip",
+   "description": "Ibara Kuro Black Label (2006/02/06. MASTER VER.)",
+   "annee": "2006",
+   "editeur": "Cave (AMI license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "ikari": {
+   "fichier": "ikari.zip",
+   "description": "Ikari Warriors (US JAMMA)",
+   "annee": "1986",
+   "editeur": "SNK",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 288,
+   "hauteur": 216,
+   "res_tate": [
+    216,
+    288
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Run & gun",
+   "simultane": true
+  },
+  "imgfight": {
+   "fichier": "imgfight.zip",
+   "description": "Image Fight (World)",
+   "annee": "1988",
+   "editeur": "Irem",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 256,
+   "res_tate": [
+    256,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "jackal": {
+   "fichier": "jackal.zip",
+   "description": "Jackal (World, 8-way Joystick)",
+   "annee": "1986",
+   "editeur": "Konami",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 240,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    240
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "ket": {
+   "fichier": "ket.zip",
+   "description": "Ketsui: Kizuna Jigoku Tachi (2003/01/01. Master Ver.)",
+   "annee": "2002",
+   "editeur": "Cave (AMI license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 448,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    448
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "kingdmgp": {
+   "fichier": "kingdmgp.zip",
+   "description": "Kingdom Grandprix",
+   "annee": "1994",
+   "editeur": "Raizing / Eighting",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "kuhga": {
+   "fichier": "kuhga.zip",
+   "description": "Kuhga - Operation Code 'Vapor Trail' (Japan revision 3)",
+   "annee": "1989",
+   "editeur": "Data East Corporation",
+   "clone_de": "vaportra",
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    256
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "lastduel": {
+   "fichier": "lastduel.zip",
+   "description": "Last Duel (US New Ver.)",
+   "annee": "1988",
+   "editeur": "Capcom",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "legion": {
+   "fichier": "legion.zip",
+   "description": "Legion - Spinner-87 (World ver 2.03)",
+   "annee": "1987",
+   "editeur": "Nichibutsu",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 288,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    288
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "lethalth": {
+   "fichier": "lethalth.zip",
+   "description": "Lethal Thunder (World)",
+   "annee": "1991",
+   "editeur": "Irem",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "lgtnfght": {
+   "fichier": "lgtnfght.zip",
+   "description": "Lightning Fighters (World)",
+   "annee": "1990",
+   "editeur": "Konami",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "lsasquad": {
+   "fichier": "lsasquad.zip",
+   "description": "Land Sea Air Squad / Riku Kai Kuu Saizensen",
+   "annee": "1986",
+   "editeur": "Taito",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "lwings": {
+   "fichier": "lwings.zip",
+   "description": "Legendary Wings (US set 1)",
+   "annee": "1986",
+   "editeur": "Capcom",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "macrossp": {
+   "fichier": "macrossp.zip",
+   "description": "Macross Plus",
+   "annee": "1996",
+   "editeur": "MOSS / Banpresto",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "madshark": {
+   "fichier": "madshark.zip",
+   "description": "Mad Shark",
+   "annee": "1993",
+   "editeur": "Allumer",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "masterw": {
+   "fichier": "masterw.zip",
+   "description": "Master of Weapon (World)",
+   "annee": "1989",
+   "editeur": "Taito Corporation Japan",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "mazinger": {
+   "fichier": "mazinger.zip",
+   "description": "Mazinger Z (World)",
+   "annee": "1994",
+   "editeur": "Banpresto / Dynamic Pl. Toei Animation",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "mercs": {
+   "fichier": "mercs.zip",
+   "description": "Mercs (World 900302)",
+   "annee": "1990",
+   "editeur": "Capcom",
+   "clone_de": null,
+   "joueurs": 3,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Run & gun",
+   "simultane": true
+  },
+  "metafox": {
+   "fichier": "metafox.zip",
+   "description": "Meta Fox",
+   "annee": "1989",
+   "editeur": "Jordan I.S. / Seta",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "misncrft": {
+   "fichier": "misncrft.zip",
+   "description": "Mission Craft (version 2.7)",
+   "annee": "2000",
+   "editeur": "Sun",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 236,
+   "res_tate": [
+    236,
+    320
+   ],
+   "statut": "preliminary",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "mmpork": {
+   "fichier": "mmpork.zip",
+   "description": "Muchi Muchi Pork! (2007/ 4/17 MASTER VER.)",
+   "annee": "2007",
+   "editeur": "Cave (AMI license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "mofflott": {
+   "fichier": "mofflott.zip",
+   "description": "Maze of Flott (Japan)",
+   "annee": "1989",
+   "editeur": "Taito Corporation",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "msisaac": {
+   "fichier": "msisaac.zip",
+   "description": "Metal Soldier Isaac II",
+   "annee": "1985",
+   "editeur": "Taito Corporation",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    256
+   ],
+   "statut": "preliminary",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "mushisam": {
+   "fichier": "mushisam.zip",
+   "description": "Mushihime-Sama (2004/10/12.MASTER VER.)",
+   "annee": "2004",
+   "editeur": "Cave (AMI license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "nebulray": {
+   "fichier": "nebulray.zip",
+   "description": "Nebulas Ray (World, NR2)",
+   "annee": "1994",
+   "editeur": "Namco",
+   "clone_de": null,
+   "joueurs": 4,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 288,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    288
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "neobattl": {
+   "fichier": "neobattl.zip",
+   "description": "SD Gundam Neo Battling (Japan)",
+   "annee": "1992",
+   "editeur": "Banpresto / Sotsu Agency. Sunrise",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "ninjemak": {
+   "fichier": "ninjemak.zip",
+   "description": "Ninja Emaki (US)",
+   "annee": "1986",
+   "editeur": "Nichibutsu",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "preliminary",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "nitrobal": {
+   "fichier": "nitrobal.zip",
+   "description": "Nitro Ball (World, set 1)",
+   "annee": "1992",
+   "editeur": "Data East Corporation",
+   "clone_de": null,
+   "joueurs": 3,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "nost": {
+   "fichier": "nost.zip",
+   "description": "Nostradamus",
+   "annee": "1993",
+   "editeur": "Face",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "omega": {
+   "fichier": "omega.zip",
+   "description": "Omega",
+   "annee": "1986",
+   "editeur": "Nihon System",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "omegaf": {
+   "fichier": "omegaf.zip",
+   "description": "Omega Fighter",
+   "annee": "1989",
+   "editeur": "UPL",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 192,
+   "res_tate": [
+    192,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "ooparts": {
+   "fichier": "ooparts.zip",
+   "description": "OOPArts (prototype, joystick hack)",
+   "annee": "1992",
+   "editeur": "hack",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "outzone": {
+   "fichier": "outzone.zip",
+   "description": "Out Zone",
+   "annee": "1990",
+   "editeur": "Toaplan",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Run & gun",
+   "simultane": false
+  },
+  "phelios": {
+   "fichier": "phelios.zip",
+   "description": "Phelios",
+   "annee": "1988",
+   "editeur": "Namco",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 288,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    288
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "phoenix": {
+   "fichier": "phoenix.zip",
+   "description": "Phoenix (Amstar, set 1)",
+   "annee": "1980",
+   "editeur": "Amstar",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 208,
+   "res_tate": [
+    208,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "pinkswts": {
+   "fichier": "pinkswts.zip",
+   "description": "Pink Sweets: Ibara Sorekara (2006/04/06 MASTER VER....)",
+   "annee": "2006",
+   "editeur": "Cave (AMI license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "pinkswtssc": {
+   "fichier": "pinkswtssc.zip",
+   "description": "Pink Sweets: Suicide Club (2017/10/31 SUICIDECLUB VER., bootleg)",
+   "annee": "2017",
+   "editeur": "bootleg (Four Horsemen)",
+   "clone_de": "pinkswts",
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "plusalph": {
+   "fichier": "plusalph.zip",
+   "description": "Plus Alpha",
+   "annee": "1989",
+   "editeur": "Jaleco",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "pollux": {
+   "fichier": "pollux.zip",
+   "description": "Pollux (set 1)",
+   "annee": "1991",
+   "editeur": "Dooyong",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "raiden": {
+   "fichier": "raiden.zip",
+   "description": "Raiden (World set 1)",
+   "annee": "1990",
+   "editeur": "Seibu Kaihatsu",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "raiden2": {
+   "fichier": "raiden2.zip",
+   "description": "Raiden II (US, set 1)",
+   "annee": "1993",
+   "editeur": "Seibu Kaihatsu (Fabtek license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "raidendx": {
+   "fichier": "raidendx.zip",
+   "description": "Raiden DX (UK)",
+   "annee": "1994",
+   "editeur": "Seibu Kaihatsu",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "rdft": {
+   "fichier": "rdft.zip",
+   "description": "Raiden Fighters (Germany)",
+   "annee": "1996",
+   "editeur": "Seibu Kaihatsu (Tuning license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "rdft2": {
+   "fichier": "rdft2.zip",
+   "description": "Raiden Fighters 2 - Operation Hell Dive (Germany)",
+   "annee": "1997",
+   "editeur": "Seibu Kaihatsu (Tuning license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "retofinv": {
+   "fichier": "retofinv.zip",
+   "description": "Return of the Invaders",
+   "annee": "1985",
+   "editeur": "Taito Corporation",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 288,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    288
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "rfjet": {
+   "fichier": "rfjet.zip",
+   "description": "Raiden Fighters Jet (Germany)",
+   "annee": "1998",
+   "editeur": "Seibu Kaihatsu (Tuning license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "ridleofp": {
+   "fichier": "ridleofp.zip",
+   "description": "Riddle of Pythagoras (Japan)",
+   "annee": "1986",
+   "editeur": "Sega / Nasco",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 192,
+   "res_tate": [
+    192,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "rshark": {
+   "fichier": "rshark.zip",
+   "description": "R-Shark",
+   "annee": "1995",
+   "editeur": "Dooyong",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "ryujin": {
+   "fichier": "ryujin.zip",
+   "description": "Ryu Jin (Japan, ET910000B PCB)",
+   "annee": "1993",
+   "editeur": "Taito Corporation",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "s1945": {
+   "fichier": "s1945.zip",
+   "description": "Strikers 1945 (World)",
+   "annee": "1995",
+   "editeur": "Psikyo",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "s1945ii": {
+   "fichier": "s1945ii.zip",
+   "description": "Strikers 1945 II",
+   "annee": "1997",
+   "editeur": "Psikyo",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "s1945iii": {
+   "fichier": "s1945iii.zip",
+   "description": "Strikers 1945 III (World) / Strikers 1999 (Japan)",
+   "annee": "1999",
+   "editeur": "Psikyo",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "sandscrp": {
+   "fichier": "sandscrp.zip",
+   "description": "Sand Scorpion",
+   "annee": "1992",
+   "editeur": "Face",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "sbomber": {
+   "fichier": "sbomber.zip",
+   "description": "Space Bomber (ver. B)",
+   "annee": "1998",
+   "editeur": "Psikyo",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "scontra": {
+   "fichier": "scontra.zip",
+   "description": "Super Contra (set 1)",
+   "annee": "1988",
+   "editeur": "Konami",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Run & gun",
+   "simultane": true
+  },
+  "searchar": {
+   "fichier": "searchar.zip",
+   "description": "SAR - Search And Rescue (World)",
+   "annee": "1989",
+   "editeur": "SNK",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "sengekis": {
+   "fichier": "sengekis.zip",
+   "description": "Sengeki Striker (Asia)",
+   "annee": "1997",
+   "editeur": "Kaneko / Warashi",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "silvmil": {
+   "fichier": "silvmil.zip",
+   "description": "Silver Millennium",
+   "annee": "1995",
+   "editeur": "Para",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "skullfng": {
+   "fichier": "skullfng.zip",
+   "description": "Skull Fang (Europe 1.13)",
+   "annee": "1996",
+   "editeur": "Data East Corporation",
+   "clone_de": null,
+   "joueurs": 4,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "preliminary",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "skyadvnt": {
+   "fichier": "skyadvnt.zip",
+   "description": "Sky Adventure (World)",
+   "annee": "1989",
+   "editeur": "Alpha Denshi Co.",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "skyalert": {
+   "fichier": "skyalert.zip",
+   "description": "Sky Alert",
+   "annee": "1992",
+   "editeur": "Metro",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 360,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    360
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "skysmash": {
+   "fichier": "skysmash.zip",
+   "description": "Sky Smasher",
+   "annee": "1990",
+   "editeur": "Nihon System",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "slspirit": {
+   "fichier": "slspirit.zip",
+   "description": "Solite Spirits",
+   "annee": "1999",
+   "editeur": "Promat",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "sngkace": {
+   "fichier": "sngkace.zip",
+   "description": "Sengoku Ace (Japan, set 1)",
+   "annee": "1993",
+   "editeur": "Psikyo (Banpresto license)",
+   "clone_de": "samuraia",
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "sonicbom": {
+   "fichier": "sonicbom.zip",
+   "description": "Sonic Boom (FD1094 317-0053)",
+   "annee": "1987",
+   "editeur": "Sega",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "spcinv95": {
+   "fichier": "spcinv95.zip",
+   "description": "Space Invaders '95: The Attack Of Lunar Loonies (Ver 2.5O 1995/06/14)",
+   "annee": "1995",
+   "editeur": "Taito Corporation Japan",
+   "clone_de": null,
+   "joueurs": 4,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "srdarwin": {
+   "fichier": "srdarwin.zip",
+   "description": "Super Real Darwin (World)",
+   "annee": "1987",
+   "editeur": "Data East Corporation",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "ssi": {
+   "fichier": "ssi.zip",
+   "description": "Super Space Invaders '91 (World, revised code, Rev 1)",
+   "annee": "1990",
+   "editeur": "Taito Corporation Japan",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "ssmissin": {
+   "fichier": "ssmissin.zip",
+   "description": "S.S. Mission",
+   "annee": "1992",
+   "editeur": "Comad",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "sspirits": {
+   "fichier": "sspirits.zip",
+   "description": "Scramble Spirits (World, Floppy Based)",
+   "annee": "1988",
+   "editeur": "Sega",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 496,
+   "hauteur": 384,
+   "res_tate": [
+    384,
+    496
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "sstingry": {
+   "fichier": "sstingry.zip",
+   "description": "Super Stingray (Japan)",
+   "annee": "1986",
+   "editeur": "Alpha Denshi Co.",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "sstriker": {
+   "fichier": "sstriker.zip",
+   "description": "Sorcer Striker",
+   "annee": "1993",
+   "editeur": "Raizing",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "stagger1": {
+   "fichier": "stagger1.zip",
+   "description": "Stagger I (Japan)",
+   "annee": "1998",
+   "editeur": "Afega",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "starfigh": {
+   "fichier": "starfigh.zip",
+   "description": "Star Fighter (v1)",
+   "annee": "1990",
+   "editeur": "SunA",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "stg": {
+   "fichier": "stg.zip",
+   "description": "Strike Gunner S.T.G",
+   "annee": "1991",
+   "editeur": "Athena / Tecmo",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "stmblade": {
+   "fichier": "stmblade.zip",
+   "description": "Storm Blade (US)",
+   "annee": "1996",
+   "editeur": "Visco",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 352,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    352
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "superx": {
+   "fichier": "superx.zip",
+   "description": "Super-X (NTC)",
+   "annee": "1994",
+   "editeur": "Dooyong (NTC license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "tcobra2": {
+   "fichier": "tcobra2.zip",
+   "description": "Twin Cobra II (Ver 2.1O 1995/11/30)",
+   "annee": "1995",
+   "editeur": "Taito Corporation Japan",
+   "clone_de": null,
+   "joueurs": 4,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 232,
+   "res_tate": [
+    232,
+    320
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "tdragon2": {
+   "fichier": "tdragon2.zip",
+   "description": "Thunder Dragon 2 (9th Nov. 1993)",
+   "annee": "1993",
+   "editeur": "NMK",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "tdragonb": {
+   "fichier": "tdragonb.zip",
+   "description": "Thunder Dragon (bootleg with Raiden sounds, encrypted)",
+   "annee": "1991",
+   "editeur": "bootleg",
+   "clone_de": "tdragon",
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "terracre": {
+   "fichier": "terracre.zip",
+   "description": "Terra Cresta (YM3526 set 1)",
+   "annee": "1985",
+   "editeur": "Nichibutsu",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "terracren": {
+   "fichier": "terracren.zip",
+   "description": "Terra Cresta (YM2203)",
+   "annee": "1985",
+   "editeur": "Nichibutsu",
+   "clone_de": "terracre",
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "tharrier": {
+   "fichier": "tharrier.zip",
+   "description": "Task Force Harrier",
+   "annee": "1989",
+   "editeur": "UPL",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "tigerh": {
+   "fichier": "tigerh.zip",
+   "description": "Tiger-Heli (US)",
+   "annee": "1985",
+   "editeur": "Toaplan / Taito America Corp.",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 296,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    296
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "timesold": {
+   "fichier": "timesold.zip",
+   "description": "Time Soldiers (US Rev 3)",
+   "annee": "1987",
+   "editeur": "Alpha Denshi Co. (SNK/Romstar license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "tndrcade": {
+   "fichier": "tndrcade.zip",
+   "description": "Thundercade / Twin Formation",
+   "annee": "1987",
+   "editeur": "Seta (Taito license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "tnextspc": {
+   "fichier": "tnextspc.zip",
+   "description": "The Next Space (set 1)",
+   "annee": "1989",
+   "editeur": "SNK",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "tnk3": {
+   "fichier": "tnk3.zip",
+   "description": "T.N.K III (US)",
+   "annee": "1985",
+   "editeur": "SNK",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 288,
+   "hauteur": 216,
+   "res_tate": [
+    216,
+    288
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Run & gun",
+   "simultane": true
+  },
+  "tokio": {
+   "fichier": "tokio.zip",
+   "description": "Tokio / Scramble Formation (newer)",
+   "annee": "1986",
+   "editeur": "Taito Corporation",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "truxton": {
+   "fichier": "truxton.zip",
+   "description": "Truxton / Tatsujin",
+   "annee": "1988",
+   "editeur": "Toaplan / Taito Corporation",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "truxton2": {
+   "fichier": "truxton2.zip",
+   "description": "Truxton II / Tatsujin Oh",
+   "annee": "1992",
+   "editeur": "Toaplan",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "turbofrc": {
+   "fichier": "turbofrc.zip",
+   "description": "Turbo Force (World, set 1)",
+   "annee": "1991",
+   "editeur": "Video System Co.",
+   "clone_de": null,
+   "joueurs": 3,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 352,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    352
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "twinbee": {
+   "fichier": "twinbee.zip",
+   "description": "TwinBee (ROM version)",
+   "annee": "1985",
+   "editeur": "Konami",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "twincobr": {
+   "fichier": "twincobr.zip",
+   "description": "Twin Cobra (World)",
+   "annee": "1987",
+   "editeur": "Toaplan / Taito Corporation",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "twineag2": {
+   "fichier": "twineag2.zip",
+   "description": "Twin Eagle II - The Rescue Mission",
+   "annee": "1994",
+   "editeur": "Seta",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 336,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    336
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "twineagl": {
+   "fichier": "twineagl.zip",
+   "description": "Twin Eagle - Revenge Joe's Brother",
+   "annee": "1988",
+   "editeur": "Seta (Taito license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "twinhawk": {
+   "fichier": "twinhawk.zip",
+   "description": "Twin Hawk (World)",
+   "annee": "1989",
+   "editeur": "Taito Corporation Japan",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "ultrax": {
+   "fichier": "ultrax.zip",
+   "description": "Ultra X Weapons / Ultra Keibitai",
+   "annee": "1995",
+   "editeur": "Banpresto / Tsuburaya Productions / Seta",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 336,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    336
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "valkyrie": {
+   "fichier": "valkyrie.zip",
+   "description": "Valkyrie no Densetsu (Japan)",
+   "annee": "1989",
+   "editeur": "Namco",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 288,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    288
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "vandyke": {
+   "fichier": "vandyke.zip",
+   "description": "Vandyke (Japan)",
+   "annee": "1990",
+   "editeur": "UPL",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 256,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    256
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "varth": {
+   "fichier": "varth.zip",
+   "description": "Varth: Operation Thunderstorm (World 920714)",
+   "annee": "1992",
+   "editeur": "Capcom",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "vasara": {
+   "fichier": "vasara.zip",
+   "description": "Vasara",
+   "annee": "2000",
+   "editeur": "Visco",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 336,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    336
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "vasara2": {
+   "fichier": "vasara2.zip",
+   "description": "Vasara 2 (set 1)",
+   "annee": "2001",
+   "editeur": "Visco",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 336,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    336
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "vfive": {
+   "fichier": "vfive.zip",
+   "description": "V-Five (Japan)",
+   "annee": "1993",
+   "editeur": "Toaplan",
+   "clone_de": "grindstm",
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "victroad": {
+   "fichier": "victroad.zip",
+   "description": "Victory Road",
+   "annee": "1986",
+   "editeur": "SNK",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 288,
+   "hauteur": 216,
+   "res_tate": [
+    216,
+    288
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": "Run & gun",
+   "simultane": true
+  },
+  "vimana": {
+   "fichier": "vimana.zip",
+   "description": "Vimana (World, set 1)",
+   "annee": "1991",
+   "editeur": "Toaplan",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "viprp1": {
+   "fichier": "viprp1.zip",
+   "description": "Viper Phase 1 (New Version, World)",
+   "annee": "1995",
+   "editeur": "Seibu Kaihatsu",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "imperfect",
+   "verifie": true,
+   "categorie": "Shoot'em up",
+   "simultane": false
+  },
+  "vmetal": {
+   "fichier": "vmetal.zip",
+   "description": "Varia Metal",
+   "annee": "1995",
+   "editeur": "Excellent System",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 90,
+   "tate": true,
+   "largeur": 304,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    304
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "volfied": {
+   "fichier": "volfied.zip",
+   "description": "Volfied (World, revision 1)",
+   "annee": "1989",
+   "editeur": "Taito Corporation Japan",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "wingforc": {
+   "fichier": "wingforc.zip",
+   "description": "Wing Force (Japan, prototype)",
+   "annee": "1993",
+   "editeur": "A.I (Atlus license)",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 224,
+   "res_tate": [
+    224,
+    320
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "wivernwg": {
+   "fichier": "wivernwg.zip",
+   "description": "Wivern Wings",
+   "annee": "2001",
+   "editeur": "SemiCom",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 236,
+   "res_tate": [
+    236,
+    320
+   ],
+   "statut": "preliminary",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "wrofaero": {
+   "fichier": "wrofaero.zip",
+   "description": "War of Aero - Project MEIOU",
+   "annee": "1993",
+   "editeur": "Yang Cheng",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "x2222": {
+   "fichier": "x2222.zip",
+   "description": "X2222 (final debug?)",
+   "annee": "2000",
+   "editeur": "Oriental Soft / Promat",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 320,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    320
+   ],
+   "statut": "preliminary",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  },
+  "zingzip": {
+   "fichier": "zingzip.zip",
+   "description": "Zing Zing Zip (World) / Zhen Zhen Ji Pao (China?)",
+   "annee": "1992",
+   "editeur": "Allumer / Tecmo",
+   "clone_de": null,
+   "joueurs": 2,
+   "rotation": 270,
+   "tate": true,
+   "largeur": 384,
+   "hauteur": 240,
+   "res_tate": [
+    240,
+    384
+   ],
+   "statut": "good",
+   "verifie": true,
+   "categorie": null,
+   "simultane": null
+  }
+ }
+}
